@@ -5,7 +5,7 @@ const CONFIG = {
   nombre: "Katya Hiromi",
   nombreCorto: "Katya",
   edad: "4",
-  frase: "¡Ven a celebrar conmigo una Navidad muy especial! Habrá juegos, pastel y mucha diversión.",
+  frase: "¡Ven a celebrar conmigo un cumpleaños muy especial! Habrá juegos, pastel y mucha diversión.",
 
   // Fecha y hora de inicio (zona horaria de México, -06:00)
   fechaEvento: "2026-12-27T15:00:00-06:00",
@@ -14,7 +14,7 @@ const CONFIG = {
 
   lugar: {
     titulo: "Casa de mis abuelitos",
-    direccion: "San José de Tapia, Córdoba, Veracruz",
+    direccion: "Calle Morelos en San José de Tapia, Córdoba, Veracruz",
     hora: "3:00 PM",
     mapsUrl: "https://maps.app.goo.gl/pku4c8Q1X1tsRJVe6",
   },
